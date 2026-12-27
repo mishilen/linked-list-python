@@ -19,7 +19,7 @@ class LinkedList:
         self.head = None
 
     # adding to the linked list
-    def append(self, value):
+    def append(self, value) -> None:
         new_node = Node(value)
 
         if self.head == None:
@@ -33,7 +33,7 @@ class LinkedList:
         
         current.tail = new_node
 
-    def traverse(self):
+    def traverse(self) -> None:
         current = self.head
             
         while current != None:
@@ -42,7 +42,7 @@ class LinkedList:
 
         print()
 
-    def search(self, value):
+    def search(self, value) -> bool:
         current = self.head
             
         while current != None:
@@ -53,7 +53,7 @@ class LinkedList:
 
         return False
 
-    def remove(self, value):
+    def remove(self, value) -> bool:
         current = self.head
 
         if current == None:
@@ -73,6 +73,8 @@ class LinkedList:
                 return True
             
             current = current.next
+
+        return False
 
 
 if __name__ == "__main__":
